@@ -4,11 +4,11 @@ Application Android autonome pour contrôler le ruban Govee en local, sans PC ni
 
 ## Télécharger l’APK
 
-Une fois la Release GitHub publiée, l’APK sera disponible dans [la dernière version publiée](https://github.com/ZBICARAMUL/led_voice_android/releases/latest), sous le nom `LED-Voice-Android-2.7.apk`. Le dépôt est privé : il faut être connecté et y avoir accès pour télécharger le fichier.
+Une fois la Release GitHub publiée, l’APK sera disponible dans [la dernière version publiée](https://github.com/ZBICARAMUL/led_voice/releases/latest), sous le nom `LED-Voice-Android-2.7.apk`. Le dépôt est privé : il faut être connecté et y avoir accès pour télécharger le fichier.
 
 ## Utilisation
 
-1. Télécharger puis installer l’APK depuis [la dernière Release](https://github.com/ZBICARAMUL/led_voice_android/releases/latest).
+1. Télécharger puis installer l’APK depuis [la dernière Release](https://github.com/ZBICARAMUL/led_voice/releases/latest).
 2. Ouvrir **LED Voice**, autoriser le microphone et saisir l’adresse IPv4 du ruban.
 3. Appuyer sur **Tester la LED (rouge)** pour vérifier la connexion au ruban.
 4. Utiliser la roue de couleur et le curseur d’intensité, puis appuyer sur **Appliquer au ruban** pour envoyer la couleur choisie.
