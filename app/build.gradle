@@ -1,0 +1,36 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "fr.ledvoice"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "fr.ledvoice"
+        minSdk 23
+        targetSdk 35
+        versionCode 18
+        versionName "2.7"
+
+        ndk {
+            abiFilters "arm64-v8a", "armeabi-v7a"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    androidResources {
+        noCompress += ["zip"]
+    }
+}
+
+dependencies {
+    implementation "com.alphacephei:vosk-android:0.3.75@aar"
+    implementation "net.java.dev.jna:jna:5.18.1@aar"
+
+    testImplementation "junit:junit:4.13.2"
+}
